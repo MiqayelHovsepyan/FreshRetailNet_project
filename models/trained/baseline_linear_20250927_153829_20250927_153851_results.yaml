@@ -1,0 +1,220 @@
+eval_metrics:
+  Bias: !!python/object/apply:numpy._core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    s0nKre3x1L8=
+  Bias_Percentage: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    p4wF5fFDO8A=
+  MAE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    w25MzZe+6j8=
+  MAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    7Knfy52CqUE=
+  MASE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAA+P8=
+  RMSE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    HdNIlTPI+z8=
+  sMAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    tP10clhSVEA=
+feature_importance:
+  activity_flag: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    ESfnS/LU4T8=
+  avg_humidity: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    ctSigWrtsj8=
+  avg_temperature: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    O/jMdd9xsj8=
+  avg_wind_level: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    tqOcg3KBoD8=
+  day_of_month: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    TtigJVzjpD8=
+  day_of_week: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zVozpUGAiz8=
+  day_of_week_cos: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    gq7Qt3yfoT8=
+  day_of_week_sin: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    ZvIL4jYQZz8=
+  days_since_start: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    Yl3YK2Socz8=
+  discount: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    o7AGgVCB6j8=
+  discount_evening: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  discount_weekend: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    jjYjhpWXwT8=
+  first_category_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    2qv7fpE6oz8=
+  holiday_flag: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    kSzb0VuRrD8=
+  hour: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAoDw=
+  hour_cos: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  hour_sin: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAApDw=
+  hours_since_start: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    NV7YK2Socz8=
+  is_evening_rush: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  is_late_night: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  is_lunch_time: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  is_morning_rush: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  is_weekday: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    uT9nKSAtuD8=
+  is_weekend: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zj9nKSAtuD8=
+  management_group_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    V77kCGnTvT8=
+  month: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    itxKY/ytOD8=
+  month_cos: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    EOnKKQ4HyD8=
+  month_sin: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    DgdlOouVsz8=
+  precpt: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    JnxYAFmkcj8=
+  quarter: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    Hc15x5+upT8=
+  rain_weekend_interaction: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    Rds9UPRMjz8=
+  second_category_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    liFDarI/wz8=
+  stock_hour6_22_cnt: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    W7QqPzcZwz8=
+  temp_hour_interaction: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  third_category_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    2bkA+5KfxD8=
+  week_of_year: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    jGiuBVWlbj8=
+model_config:
+  alpha: 1.0
+  normalize: true
+model_name: LinearRegression_linear
+n_eval_samples: 35000
+n_features: 39
+n_train_samples: 450000
+train_metrics:
+  Bias: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    RBsStw15dz8=
+  Bias_Percentage: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    DyM0Awxy4j8=
+  MAE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    HSkaaOYX5j8=
+  MAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    gmBJNUIsrUE=
+  RMSE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    hlty6MBA8z8=
+  sMAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    Ym7AcXEgUkA=
+training_time_seconds: 3.83789

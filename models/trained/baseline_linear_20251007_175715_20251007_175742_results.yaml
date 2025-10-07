@@ -1,0 +1,276 @@
+eval_metrics:
+  Bias: !!python/object/apply:numpy._core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    aPuriyrS378=
+  Bias_Percentage: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    uNsPaC22RMA=
+  MAE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    WkDYzfmP4T8=
+  MAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    xVFVElfmS0A=
+  MASE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAA+P8=
+  RMSE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    ik5WXC2b7z8=
+  sMAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    VI+6uhU+V0A=
+feature_importance:
+  activity_flag: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    rxP0WbHboD8=
+  category_avg_discount: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    z/kKA88crj8=
+  city_sales_total: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    wqRS68kfkD8=
+  day_of_week: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    sedEcCejeD8=
+  discount: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zGmylzf6lz8=
+  discount_change: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    4rnHfuE/ij8=
+  dow_cos: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    vJ8n34VKcz8=
+  dow_sin: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    OdBDU6jNbT8=
+  ending_promo: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    yJAW0nAseD8=
+  first_category_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    g+8gvdJpvD8=
+  first_category_id_cannibalization_index: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    3h+q7G9y9z8=
+  first_category_id_sales_total: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    x4PM3gyY0j8=
+  holiday_flag: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    XUfiordHdj8=
+  hour: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAxjw=
+  hour_cos: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAIB5sTw=
+  hour_sin: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAvjw=
+  hour_x_day: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAACAtDw=
+  hour_x_month: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAArDw=
+  humidity: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    ahYO+SkKZT8=
+  is_hot_afternoon: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  is_hot_weekend: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    s2YAhUZwYT8=
+  is_rainy_morning: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  is_windy_evening: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  management_group_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    Hmbj3CJtlD8=
+  month: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    oGVYBCtutz8=
+  month_cos: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    Ze79vsXNoz8=
+  month_sin: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    lLwdXBI+sT8=
+  new_promo: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QtfeK4CYUz8=
+  precip_change_1d: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    e/+YX40pRD8=
+  precipitation: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    DZG6uH8tND8=
+  prev_discount: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QfqmkYsfQj8=
+  product_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    rY2VvidjgD8=
+  promo_afternoon: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAAAAA=
+  promo_morning: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    z5yoEPDYzz8=
+  promo_weekend: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    kRCgsiWGgz8=
+  second_category_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    R2PRIjIPsD8=
+  second_category_id_cannibalization_index: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    8Tn+HClNyT8=
+  second_category_id_sales_total: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    O+AT7MqEsj8=
+  stock_hour6_22_cnt: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AtvKlr7IjT8=
+  store_avg_discount: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    9QneYaPXcz8=
+  store_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    wE90RAcUQT8=
+  store_to_first_category_id_sales_ratio: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    TTMhR3REjj8=
+  store_to_second_category_id_sales_ratio: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    XVpN+VYEYD8=
+  store_to_third_category_id_sales_ratio: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    qNW9V1sGkD8=
+  temp_change_1d: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    gomYUrEqYz8=
+  temperature: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    18r7IFN1hD8=
+  third_category_id: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    14VKIrSPgj8=
+  third_category_id_cannibalization_index: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    LSoGIdgrwz8=
+  third_category_id_sales_total: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    cS1rTlTupD8=
+  wind_level: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    bR5WrYVgbj8=
+model_config:
+  alpha: 1.0
+  normalize: true
+model_name: LinearRegression_linear
+n_eval_samples: 35000
+n_features: 73
+n_train_samples: 450000
+train_metrics:
+  Bias: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    PQ2o2humiD8=
+  Bias_Percentage: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    f33CbZ9e8z8=
+  MAE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    xzOxGqngyT8=
+  MAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    YMVXIvd4gEE=
+  RMSE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    rVoGH7v01T8=
+  sMAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    2bSeX2FCQkA=
+training_time_seconds: 5.490875

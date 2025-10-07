@@ -1,0 +1,25 @@
+2025-09-28 18:41:10,039 - INFO - Loading FreshRetailNet-50K dataset from HuggingFace...
+2025-09-28 18:41:27,652 - INFO - Successfully loaded:
+2025-09-28 18:41:27,652 - INFO -   Training samples: 450,000
+2025-09-28 18:41:27,652 - INFO -   Evaluation samples: 35,000
+2025-09-28 18:41:27,657 - INFO -   Date range: 2024-03-28 00:00:00 to 2024-06-25 00:00:00
+2025-09-29 14:52:55,336 - INFO - Loading FreshRetailNet-50K dataset from HuggingFace...
+2025-09-29 14:53:14,020 - INFO - Successfully loaded:
+2025-09-29 14:53:14,020 - INFO -   Training samples: 450,000
+2025-09-29 14:53:14,020 - INFO -   Evaluation samples: 35,000
+2025-09-29 14:53:14,023 - INFO -   Date range: 2024-03-28 00:00:00 to 2024-06-25 00:00:00
+2025-09-29 17:49:26,702 - INFO - Loading FreshRetailNet-50K dataset from HuggingFace...
+2025-09-29 17:49:44,746 - INFO - Successfully loaded:
+2025-09-29 17:49:44,747 - INFO -   Training samples: 450,000
+2025-09-29 17:49:44,747 - INFO -   Evaluation samples: 35,000
+2025-09-29 17:49:44,751 - INFO -   Date range: 2024-03-28 00:00:00 to 2024-06-25 00:00:00
+2025-09-29 18:48:25,897 - INFO - Loading FreshRetailNet-50K dataset from HuggingFace...
+2025-09-29 18:48:42,642 - INFO - Successfully loaded:
+2025-09-29 18:48:42,642 - INFO -   Training samples: 450,000
+2025-09-29 18:48:42,642 - INFO -   Evaluation samples: 35,000
+2025-09-29 18:48:42,645 - INFO -   Date range: 2024-03-28 00:00:00 to 2024-06-25 00:00:00
+2025-10-01 13:06:22,269 - INFO - Loading FreshRetailNet-50K dataset from HuggingFace...
+2025-10-01 13:06:41,410 - INFO - Successfully loaded:
+2025-10-01 13:06:41,411 - INFO -   Training samples: 450,000
+2025-10-01 13:06:41,411 - INFO -   Evaluation samples: 35,000
+2025-10-01 13:06:41,416 - INFO -   Date range: 2024-03-28 00:00:00 to 2024-06-25 00:00:00
